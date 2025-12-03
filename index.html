@@ -4,52 +4,57 @@
     <link rel="stylesheet" href="./style.css">
   </head>
   <body>
-    <h2 class="title">Calculadora Online</h2>
-    <p class="j9-calculator-value calculator-value"></p>
+      <header>
+          <h2 class="title">Calculadora Online</h2>
+      </header>
+      <main class="calculator-container">
+      
+      <div class="result-container">
+          <p class="j9-calculator-value calculator-value"></p>
+      </div>
 
-    <p>
-      <button onclick="updateCalculation('1')" class="number-button">1</button>
-      <button onclick="updateCalculation('2')" class="number-button">2</button>
-      <button onclick="updateCalculation('3')" class="number-button">3</button>
-      <button onclick="updateCalculation(' + ')" class="operator-button">+</button>
-    </p>
+      <p>
+        <button onclick="updateCalculation('1')" class="number-button">1</button>
+        <button onclick="updateCalculation('2')" class="number-button">2</button>
+        <button onclick="updateCalculation('3')" class="number-button">3</button>
+        <button onclick="updateCalculation(' + ')" class="operator-button">+</button>
+      </p>
 
-    <p>
-      <button onclick="updateCalculation('4')" class="number-button">4</button>
-      <button onclick="updateCalculation('5')" class="number-button">5</button>
-      <button onclick="updateCalculation('6')" class="number-button">6</button>
-      <button onclick="updateCalculation(' - ')" class="operator-button">-</button>
-    </p>
+      <p>
+        <button onclick="updateCalculation('4')" class="number-button">4</button>
+        <button onclick="updateCalculation('5')" class="number-button">5</button>
+        <button onclick="updateCalculation('6')" class="number-button">6</button>
+        <button onclick="updateCalculation(' - ')" class="operator-button">-</button>
+      </p>
 
-    <p>
-      <button onclick="updateCalculation('7')" class="number-button">7</button>
-      <button onclick="updateCalculation('8')" class="number-button">8</button>
-      <button onclick="updateCalculation('9')" class="number-button">9</button>
-      <button onclick="updateCalculation(' * ')" class="operator-button">*</button>
-    </p>
+      <p>
+        <button onclick="updateCalculation('7')" class="number-button">7</button>
+        <button onclick="updateCalculation('8')" class="number-button">8</button>
+        <button onclick="updateCalculation('9')" class="number-button">9</button>
+        <button onclick="updateCalculation(' * ')" class="operator-button">*</button>
+      </p>
 
-    <p>
-      <button onclick="updateCalculation('0')" class="number-button">0</button>
-      <button onclick="updateCalculation('.')" class="number-button">.</button>
+      <p>
+        <button onclick="updateCalculation('0')" class="number-button">0</button>
+        <button onclick="updateCalculation('.')" class="number-button">.</button>
 
-      <button onclick="
-        calculation = eval(calculation);
-        localStorage.setItem('calculation', calculation);
-        document.querySelector('.j9-calculator-value').innerHTML = calculation;
-      " class="number-button">=</button>
+        <button onclick="
+          calculation = eval(calculation);
+          localStorage.setItem('calculation', calculation);
+          document.querySelector('.j9-calculator-value').innerHTML = calculation;
+        " class="number-button">=</button>
 
-      <button onclick="updateCalculation(' / ')" class="operator-button">/</button>
-    </p>
+        <button onclick="updateCalculation(' / ')" class="operator-button">/</button>
+      </p>
 
-    <p>
-      <button onclick="
-        calculation = '';
-        localStorage.setItem('calculation', calculation);
-        document.querySelector('.j9-calculator-value').innerHTML = calculation;
-      " class="number-button">Clear</button>
-    </p>
-
-
+      <p>
+        <button onclick="
+          calculation = '';
+          localStorage.setItem('calculation', calculation);
+          document.querySelector('.j9-calculator-value').innerHTML = calculation;
+        " class="number-button">Clear</button>
+      </p>
+    </main>
     <script src="./script.js"></script>
   </body>
 </html>
